@@ -1,0 +1,1 @@
+This is a list of technical flaws that should or could be fixed. If you notice something that could be fixed, that isn't a "bug" -- write it down here. These technical issues will be occasionally edited, and some of them will be turned into tickets.
